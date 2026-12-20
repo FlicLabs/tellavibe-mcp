@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tellavibe": {
+      "type": "http",
+      "url": "https://tellavibe.com/api/mcp"
+    }
+  }
+}

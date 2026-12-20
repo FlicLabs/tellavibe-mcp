@@ -1,0 +1,33 @@
+{
+  "name": "tellavibe",
+  "version": "1.1.0",
+  "description": "Browse themes and get links to Tellavibe Studio, the storyboard editor or live QR setup.",
+  "homepage": "https://tellavibe.com/auth.md",
+  "author": {
+    "name": "Tellavibe",
+    "url": "https://tellavibe.com"
+  },
+  "repository": "https://github.com/FlicLabs/tellavibe-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "tellavibe",
+    "storyboards",
+    "graphic-recording",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tellavibe",
+    "shortDescription": "Browse themes and get links to Tellavibe Studio, the storyboard editor or live QR setup.",
+    "longDescription": "All four MCP tools are free. Keep stories and audience details out of chat. Enter your story in Tellavibe Studio. Drawing may use credits. Sharing is a separate step. The optional $5 Starter Pass is a one-time purchase for 500 credits.",
+    "websiteURL": "https://tellavibe.com/auth.md",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Find a sketch theme and give me a wide storyboard link for my talk. I’ll add the story myself."
+    ]
+  }
+}

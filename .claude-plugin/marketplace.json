@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "tellavibe",
+  "owner": {
+    "name": "Tellavibe"
+  },
+  "metadata": {
+    "description": "Browse themes and get links to Tellavibe Studio, the storyboard editor or live QR setup."
+  },
+  "plugins": [
+    {
+      "name": "tellavibe",
+      "source": "./",
+      "description": "Browse themes and get links to Tellavibe Studio, the storyboard editor or live QR setup."
+    }
+  ]
+}
